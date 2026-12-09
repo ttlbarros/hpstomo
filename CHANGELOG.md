@@ -7,6 +7,8 @@
 - Continuous integration (GitHub Actions): build and `make test` on every push
   and pull request.
 - `CONTRIBUTING.md`.
+- `CODE_OF_CONDUCT.md` (Contributor Covenant 2.1), linked from `README.md` and
+  `CONTRIBUTING.md` (#6, by @Abdullatheef01).
 
 ### Changed
 

@@ -3,6 +3,9 @@
 Thank you for your interest in *hpstomo*. Bug reports, questions, suggestions
 and code contributions are welcome.
 
+This project follows a [Code of Conduct](./CODE_OF_CONDUCT.md). By
+participating, you are expected to uphold it.
+
 ## Reporting bugs and asking questions
 
 Please open an [issue](https://github.com/ttlbarros/hpstomo/issues) and include:
@@ -54,5 +57,3 @@ issue.
 
 By contributing, you agree that your contributions will be distributed under
 the MIT license of the project (see [LICENSE](./LICENSE)).
-
-Please read our [Code of Conduct](CODE_OF_CONDUCT.md).
