@@ -334,3 +334,5 @@ Copyright (c) 2024 Universidade Federal do Rio Grande do Norte (UFRN), Natal.
 
 <br />
 <div id='trinh2017bessel'/>[5] P.-T. Trinh, R. Brossier, L. Métivier, J. Virieux, P. Wellington, Bessel smoothing filter for spectral-element mesh, Geophysical Journal International 209 (3) (2017) 1489–1512.
+
+Please read our [Code of Conduct](CODE_OF_CONDUCT.md).
