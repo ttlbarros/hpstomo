@@ -54,3 +54,5 @@ issue.
 
 By contributing, you agree that your contributions will be distributed under
 the MIT license of the project (see [LICENSE](./LICENSE)).
+
+Please read our [Code of Conduct](CODE_OF_CONDUCT.md).
